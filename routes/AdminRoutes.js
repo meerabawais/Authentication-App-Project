@@ -1,9 +1,9 @@
 const express = require('express');
 const bcrypt = require('bcryptjs');
-const Admin = require('../models/Admin'); // ✅ Use consistent model name
+const Admin = require('../models/Admin'); 
 const router = express.Router();
 
-// Register Admin
+
 router.post('/register', async (req, res) => {
     const { name, email, password } = req.body;
 
@@ -21,7 +21,7 @@ router.post('/register', async (req, res) => {
     }
 });
 
-// Login Admin
+
 router.post('/login', async (req, res) => {
     const { email, password } = req.body;
 
